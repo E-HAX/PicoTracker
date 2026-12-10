@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09T23:22:50.347199+00:00",
+  "last_updated": "2026-12-10T11:31:55.119676+00:00",
   "leaderboard": [
     {
       "username": "jdoe2374",
@@ -130,20 +130,20 @@
       "total": 200
     },
     {
+      "username": "rakshaa",
+      "name": "Nirali Kushwaha",
+      "easy": 113,
+      "medium": 28,
+      "hard": 0,
+      "total": 197
+    },
+    {
       "username": "Sakshamm",
       "name": "Saksham Garg",
       "easy": 55,
       "medium": 47,
       "hard": 0,
       "total": 196
-    },
-    {
-      "username": "rakshaa",
-      "name": "Nirali Kushwaha",
-      "easy": 113,
-      "medium": 27,
-      "hard": 0,
-      "total": 194
     },
     {
       "username": "pointbreak007",
