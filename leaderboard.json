@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22T21:08:00.583847+00:00",
+  "last_updated": "2026-12-23T01:29:33.944975+00:00",
   "leaderboard": [
     {
       "username": "jdoe2374",
@@ -138,20 +138,20 @@
       "total": 201
     },
     {
+      "username": "imightlose",
+      "name": "Shobhit Pandey",
+      "easy": 78,
+      "medium": 36,
+      "hard": 2,
+      "total": 198
+    },
+    {
       "username": "Sakshamm",
       "name": "Saksham Garg",
       "easy": 55,
       "medium": 47,
       "hard": 0,
       "total": 196
-    },
-    {
-      "username": "imightlose",
-      "name": "Shobhit Pandey",
-      "easy": 78,
-      "medium": 34,
-      "hard": 2,
-      "total": 192
     },
     {
       "username": "pointbreak007",
