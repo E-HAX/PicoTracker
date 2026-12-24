@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T14:58:42.301301+00:00",
+  "last_updated": "2026-12-24T20:35:46.756982+00:00",
   "leaderboard": [
     {
       "username": "jdoe2374",
@@ -170,6 +170,14 @@
       "total": 175
     },
     {
+      "username": "prabk55",
+      "name": "Prabhakar Kumar",
+      "easy": 40,
+      "medium": 36,
+      "hard": 1,
+      "total": 154
+    },
+    {
       "username": "Ananya0501",
       "name": "Ananya",
       "easy": 82,
@@ -202,12 +210,12 @@
       "total": 147
     },
     {
-      "username": "prabk55",
-      "name": "Prabhakar Kumar",
-      "easy": 35,
+      "username": "Nmn007",
+      "name": "Naman",
+      "easy": 16,
       "medium": 34,
-      "hard": 1,
-      "total": 143
+      "hard": 4,
+      "total": 142
     },
     {
       "username": "n1flheim",
@@ -224,14 +232,6 @@
       "medium": 19,
       "hard": 0,
       "total": 139
-    },
-    {
-      "username": "Nmn007",
-      "name": "Naman",
-      "easy": 16,
-      "medium": 30,
-      "hard": 4,
-      "total": 130
     },
     {
       "username": "Akshatt07",
