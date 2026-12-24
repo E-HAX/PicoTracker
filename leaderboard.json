@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T07:20:46.774882+00:00",
+  "last_updated": "2026-12-24T14:58:42.301301+00:00",
   "leaderboard": [
     {
       "username": "jdoe2374",
@@ -226,12 +226,28 @@
       "total": 139
     },
     {
+      "username": "Nmn007",
+      "name": "Naman",
+      "easy": 16,
+      "medium": 30,
+      "hard": 4,
+      "total": 130
+    },
+    {
       "username": "Akshatt07",
       "name": "Akshat Budhori",
       "easy": 94,
       "medium": 12,
       "hard": 0,
       "total": 130
+    },
+    {
+      "username": "baldev1408singh",
+      "name": "Baldev Singh",
+      "easy": 71,
+      "medium": 19,
+      "hard": 0,
+      "total": 128
     },
     {
       "username": "Himank",
@@ -248,14 +264,6 @@
       "medium": 15,
       "hard": 0,
       "total": 125
-    },
-    {
-      "username": "baldev1408singh",
-      "name": "Baldev Singh",
-      "easy": 66,
-      "medium": 19,
-      "hard": 0,
-      "total": 123
     },
     {
       "username": "hardik1200",
@@ -312,14 +320,6 @@
       "medium": 9,
       "hard": 0,
       "total": 98
-    },
-    {
-      "username": "Nmn007",
-      "name": "Naman",
-      "easy": 16,
-      "medium": 18,
-      "hard": 4,
-      "total": 94
     },
     {
       "username": "daksh2011",
