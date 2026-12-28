@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-28T11:13:08.843306+00:00",
+  "last_updated": "2026-12-28T21:36:15.370496+00:00",
   "leaderboard": [
     {
       "username": "jdoe2374",
@@ -66,20 +66,20 @@
       "total": 255
     },
     {
+      "username": "rushilarora",
+      "name": "Rushil Arora",
+      "easy": 100,
+      "medium": 44,
+      "hard": 1,
+      "total": 238
+    },
+    {
       "username": "hackernull1",
       "name": "Rishabh Sakhuja",
       "easy": 62,
       "medium": 34,
       "hard": 12,
       "total": 236
-    },
-    {
-      "username": "rushilarora",
-      "name": "Rushil Arora",
-      "easy": 92,
-      "medium": 41,
-      "hard": 1,
-      "total": 221
     },
     {
       "username": "vrindam667",
@@ -116,10 +116,10 @@
     {
       "username": "Dhruv3142",
       "name": "Dhruv Sharma",
-      "easy": 93,
+      "easy": 94,
       "medium": 37,
       "hard": 0,
-      "total": 204
+      "total": 205
     },
     {
       "username": "RandomBruh",
