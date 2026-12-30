@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T08:34:59.877964+00:00",
+  "last_updated": "2026-12-30T16:30:25.166100+00:00",
   "leaderboard": [
     {
       "username": "jdoe2374",
@@ -194,20 +194,20 @@
       "total": 153
     },
     {
+      "username": "Nmn007",
+      "name": "Naman",
+      "easy": 16,
+      "medium": 35,
+      "hard": 5,
+      "total": 151
+    },
+    {
       "username": "aashvi14",
       "name": "Aashvi",
       "easy": 81,
       "medium": 23,
       "hard": 0,
       "total": 150
-    },
-    {
-      "username": "Nmn007",
-      "name": "Naman",
-      "easy": 16,
-      "medium": 34,
-      "hard": 5,
-      "total": 148
     },
     {
       "username": "shivanshuuu67",
