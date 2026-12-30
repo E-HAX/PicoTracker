@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T16:30:25.166100+00:00",
+  "last_updated": "2026-12-30T22:26:18.925717+00:00",
   "leaderboard": [
     {
       "username": "jdoe2374",
@@ -82,6 +82,14 @@
       "total": 236
     },
     {
+      "username": "aayushk79",
+      "name": "Aayush Kumar",
+      "easy": 118,
+      "medium": 34,
+      "hard": 0,
+      "total": 220
+    },
+    {
       "username": "vrindam667",
       "name": "Name not given",
       "easy": 41,
@@ -95,14 +103,6 @@
       "easy": 28,
       "medium": 57,
       "hard": 3,
-      "total": 217
-    },
-    {
-      "username": "aayushk79",
-      "name": "Aayush Kumar",
-      "easy": 115,
-      "medium": 34,
-      "hard": 0,
       "total": 217
     },
     {
